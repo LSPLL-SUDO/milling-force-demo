@@ -1,0 +1,15 @@
+# MATLAB 临时文件
+*.asv
+*.mex*
+slprj/
+*.slxc
+
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+.vscode/
+
+# 数据与结果（体积大，不入库）
+*.mat
+*.fig
+results/
